@@ -1,0 +1,3 @@
+cd expense_tracker_api
+..\venv\Scripts\Activate
+uvicorn app.main:app --reload
